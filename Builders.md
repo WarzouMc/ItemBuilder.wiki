@@ -1,6 +1,6 @@
 # [ItemBuilder](Home) builders
 
-## [ItemBuilder#toItemStack()](MethodeUsage_toItemStack)
+## [ItemBuilder#toItemStack()](MethodUsage_toItemStack)
    ### _Usage_
    `ItemStack itemStack = ItemBuilder().toItemStack();`
    ### _Out_
