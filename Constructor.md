@@ -30,4 +30,4 @@
 
 * [ItemBuilder](Home)(JSONObject jsonObject)
   > ItemBuilder call with jsonobject (the json object need to have same construction of the toJsonObject method)
-    1. _itemStack_ -> [fromString](Builders#itembuilderfromstringstringstring)(String string).[toItemStack](Builders#itembuildertoitemstack)()
+    1. _itemStack_ -> [fromString](https://github.com/WarzouMc/ItemBuilder/wiki/Builders#itembuilderfromstringstring-string)(String string).[toItemStack](Builders#itembuildertoitemstack)()
