@@ -18,8 +18,10 @@
    ### _Out_
    > String
 
-* ## ItemBuilder#fromString()
+* ## ItemBuilder#fromString(String string)
    ### _Usage_
-   `ItemBuilder itemBuilder = ItemBuilder().fromString();`
+   `ItemBuilder itemBuilder = ItemBuilder().fromString(String String);`
    ### _Out_
    > ItemBuilder
+   ### Caution
+   **For use this method the string parameter need have the exactly same composition of the `toString()` methode**
