@@ -6,4 +6,8 @@
    ### _Out_
    > ItemStack
 
-* ## [ItemBuilder#toJSONObject()](MethodUsage_tpJSONObject)
+* ## ItemBuilder#toJSONObject()
+   ### _Usage_
+   `JSONObject jsonObject = ItemBuilder().toJSONObject();`
+   ### _Out_
+   > JSONObject
